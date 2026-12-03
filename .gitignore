@@ -1,0 +1,6 @@
+*.p12
+*.pfx
+*.txt
+!LICENSE.txt
+*.csv
+dist/
