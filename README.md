@@ -1,4 +1,4 @@
-# KeyImport-from-Directory
+# KeyImport-to-NoSpamProxy
 
 PowerShell-Skript, das S/MIME-Zertifikate mit privatem Schlüssel (`.p12` / `.pfx`) aus einem Ordner per OData in NoSpamProxy importiert.
 
